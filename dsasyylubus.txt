@@ -1,0 +1,141 @@
+Beginner Level
+Basic Data Structures
+
+Arrays: Fixed-size data structures to store elements of the same type.
+Linked Lists: A sequence of elements, where each element points to the next.
+Singly Linked List
+Doubly Linked List
+Circular Linked List
+Stacks: LIFO (Last In, First Out) structure.
+Operations: Push, Pop, Peek
+Queues: FIFO (First In, First Out) structure.
+Operations: Enqueue, Dequeue, Front, Rear
+Types:
+Simple Queue
+Circular Queue
+Priority Queue
+Strings: Sequence of characters.
+Basic string operations: Concatenation, Searching, Reversing
+Searching and Sorting
+
+Linear Search
+Binary Search (requires sorted array)
+Bubble Sort
+Selection Sort
+Insertion Sort
+Merge Sort
+Quick Sort
+Heap Sort
+Counting Sort
+Radix Sort
+Recursion: A function that calls itself.
+
+Basics of recursion (base case, recursive case)
+Factorial, Fibonacci sequence
+Time Complexity:
+
+Big-O Notation: Understanding the time complexity of algorithms.
+Common complexities: O(1), O(n), O(log n), O(n²), etc.
+Intermediate Level
+Hashing:
+
+Hash Tables/Hash Maps: Data structure that maps keys to values.
+Collision Handling: Chaining, Open Addressing (Linear, Quadratic Probing)
+Hash Functions: Designing efficient hash functions
+Trees:
+
+Binary Trees: A tree where each node has at most two children.
+Preorder, Inorder, Postorder Traversals
+Binary Search Tree (BST): A binary tree where left child < parent node < right child.
+Insertion, Deletion, Search
+AVL Trees: Self-balancing binary search tree.
+Red-Black Trees: A balanced binary search tree.
+Heap:
+Min-Heap
+Max-Heap
+Binary Heap Operations: Insert, Delete, Heapify
+Graphs:
+
+Graph Representation: Adjacency Matrix, Adjacency List
+Types of Graphs: Directed, Undirected, Weighted, Unweighted
+Graph Traversal:
+Breadth-First Search (BFS)
+Depth-First Search (DFS)
+Shortest Path Algorithms:
+Dijkstra’s Algorithm
+Bellman-Ford Algorithm
+Topological Sort (for Directed Acyclic Graphs)
+Dynamic Programming (DP):
+
+Memoization: Storing results of subproblems to avoid redundant computation.
+Tabulation: Bottom-up DP approach.
+Classic Problems:
+Fibonacci Sequence
+Longest Common Subsequence (LCS)
+Knapsack Problem (0/1, Fractional)
+Coin Change Problem
+Greedy Algorithms:
+
+Approach that makes the locally optimal choice at each stage.
+Classic Problems:
+Activity Selection
+Huffman Coding
+Fractional Knapsack
+Job Scheduling
+Advanced Level
+Advanced Graph Algorithms:
+
+Minimum Spanning Tree:
+Kruskal’s Algorithm
+Prim’s Algorithm
+Network Flow:
+Ford-Fulkerson Algorithm
+Edmonds-Karp Algorithm (BFS-based Ford-Fulkerson)
+Segment Trees:
+
+Range Query Problems: Efficiently solving problems like range sum, range minimum/maximum.
+Lazy Propagation: Optimizing updates in segment trees.
+Trie (Prefix Tree):
+
+Used for efficient string matching.
+Applications in dictionary search, autocomplete.
+Fenwick Tree (Binary Indexed Tree):
+
+A data structure that supports efficient range sum queries and point updates.
+Suffix Arrays and Suffix Trees:
+
+Advanced string data structures used in efficient substring matching, search, and processing.
+Disjoint Set (Union-Find):
+
+A data structure that helps in finding connected components in a graph.
+Union by Rank, Path Compression
+Backtracking:
+
+An algorithmic technique for solving problems incrementally.
+Classic Problems:
+N-Queens Problem
+Sudoku Solver
+Rat in a Maze
+Bit Manipulation:
+
+Techniques for efficient manipulation of individual bits.
+Problems like: Counting set bits, Bitwise AND/OR, and XOR operations.
+Mathematical Algorithms:
+
+Prime Number Algorithms: Sieve of Eratosthenes, Miller-Rabin Primality Test
+Greatest Common Divisor (GCD): Euclid’s Algorithm
+Modular Arithmetic: Fast exponentiation (Exponentiation by squaring)
+String Matching Algorithms:
+
+Knuth-Morris-Pratt (KMP) Algorithm
+Rabin-Karp Algorithm
+Boyer-Moore Algorithm
+Advanced Dynamic Programming:
+
+Bitmask DP: DP on subsets (used in problems like Traveling Salesman Problem).
+Knapsack with Bitmasking
+Graph Algorithms:
+
+Floyd-Warshall Algorithm (for all-pairs shortest path)
+A Search Algorithm*
+Johnson’s Algorithm (for all-pairs shortest path in sparse graphs)
